@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - I see you智评</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h1 { color: #007AFF; margin-bottom: 10px; }
+        h2 { color: #333; margin-top: 30px; border-bottom: 2px solid #f0f0f0; padding-bottom: 10px; }
+        p { margin-bottom: 15px; }
+        ul { margin-bottom: 15px; }
+        .highlight { font-weight: bold; color: #007AFF; }
+        .footer { margin-top: 40px; font-size: 0.8em; color: #888; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>隐私政策</h1>
+        <p><strong>生效日期：</strong>2025年1月1日</p>
+        <p>感谢您使用 <strong>I see you智评</strong>（以下简称“本应用”）。本应用由独立开发者开发，旨在为医疗专业人士提供重症监护相关的辅助评估工具。我们非常重视您的隐私，并致力于保护您的数据安全。</p>
+
+        <h2>1. 数据存储与收集</h2>
+        <p>本应用采用了<span class="highlight">完全本地化 (Local-First)</span>的设计架构：</p>
+        <ul>
+            <li><strong>无服务器存储：</strong>我们没有后端服务器。您在应用中录入的所有患者数据（包括姓名、体征、评分、照片等）均<strong>仅存储在您设备的本地沙盒中</strong>。</li>
+            <li><strong>不上传数据：</strong>我们不会收集、上传或与任何第三方共享您的患者数据。</li>
+            <li><strong>数据完全掌控：</strong>您可以随时在应用内删除所有数据。卸载应用将彻底清除设备上的所有相关数据。</li>
+        </ul>
+
+        <h2>2. 设备权限的使用</h2>
+        <p>为了提供核心功能，本应用需要请求以下设备权限，但我们严格限制其使用范围：</p>
+        <ul>
+            <li><strong>相机 (Camera)：</strong>用于扫描化验单进行 OCR 文字识别，或拍摄患者体征照片归档。图像处理均在设备本地完成，不会上传。</li>
+            <li><strong>相册 (Photo Library)：</strong>用于导入历史检查图片。应用仅访问您选择的特定图片。</li>
+            <li><strong>面容 ID / 触控 ID (Face ID / Touch ID)：</strong>用于应用锁功能，保护患者隐私。应用仅接收系统返回的“验证成功”或“失败”结果，无法访问您的生物识别特征数据。</li>
+            <li><strong>本地网络 (Local Network)：</strong>用于“看护群”功能，发现同一局域网下的同事设备以进行点对点 (P2P) 数据传输。数据通过加密通道直接传输，不经过互联网服务器。</li>
+        </ul>
+
+        <h2>3. 医疗免责声明</h2>
+        <p>本应用仅作为<strong>参考工具</strong>提供给医疗专业人士使用，不具备诊断功能，不属于医疗器械。</p>
+        <ul>
+            <li>本应用提供的评分（如 SOFA, APACHE II）计算结果仅供参考。</li>
+            <li>在使用本应用做出任何医疗决定之前，请务必结合临床实际情况并咨询医生的专业意见。</li>
+        </ul>
+
+        <h2>4. 隐私政策的变更</h2>
+        <p>我们可能会适时更新本隐私政策。更新后的政策将发布在此页面上。由于本应用不联网获取更新通知，建议您定期查看本页面。</p>
+
+        <h2>5. 联系我们</h2>
+        <p>如果您对本隐私政策有任何疑问，请联系开发者邮箱：</p>
+        <p><a href="mailto:support@example.com">support@example.com</a></p> <!-- 请替换为您的真实邮箱 -->
+        
+        <div class="footer">
+            &copy; 2025 I see you智评. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
